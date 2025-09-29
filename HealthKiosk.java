@@ -142,6 +142,18 @@ public class HealthKiosk {
 
 
                     }
+                    else if (health_metric == 3) {
+                        System.out.println("-------Simple trig helper----------");
+                        System.out.print("Enter an angle in degrees: ");
+                        double degrees = input.nextDouble();
+                        double sinOfDegrees = Math.sin(degrees);
+                        double cosOfDegrees = Math.cos(degrees);
+
+                        double roundedSinAngle = Math.round(sinOfDegrees*1000)/1000;
+                        double roundedCosAngle = Math.round(cosOfDegrees*1000)/1000;
+                        
+                        
+                    }
                     
                     break;
                 case 'c':
